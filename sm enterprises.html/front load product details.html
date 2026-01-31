@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <a href="checkout.html" alt="checkout"></a>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            background-color: teal;
+            color: white;
+            padding: 10px;
+        }
+
+        h2 {
+            margin-top: 30px;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+         /* 🔵 BUTTON STYLES */
+        .btn {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px;
+            margin: 5px;
+            width: 100%;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #0056b3;
+        }
+
+        .product-card {
+            background: #fff;
+            padding: 15px;
+            width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .product-card img {
+            height: 250px;
+            width: 100%;
+            object-fit: contain;
+        }
+
+        .price {
+            font-size: 18px;
+            font-weight: bold;
+            color: green;
+            margin-top: 10px;
+        }
+         footer {
+            background-color: darkcyan;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Product Details</h1>
+
+<h2><mark>Front Load Washing Machine :</mark></h2>
+
+<div class="products">
+
+    <div class="product-card">
+        <img src="front load tetra.jpg" alt="Top Load Liquid">
+        <p>Front Load Pouch – 1L</p>
+        <div class="price">₹289</div>
+
+        <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',289)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',289)">Buy Now</button>
+    </div>
+    <div class="product-card">
+        <img src="front load123.jpg" alt="stand">
+        <p>lavender Fragnance (2lr)</p><div class="price">₹669</div>
+
+        <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',669)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',669)">Buy Now</button>
+     </div>
+      <div class="product-card">
+        <img src="front load123.jpg" alt="stand">
+        <p>lavender Fragnance (1lr)</p><div class="price">₹349</div>
+
+        <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',349)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',349)">Buy Now</button>
+     </div>
+    <div class="product-card">
+        <img src="dscale.webp" alt="Descale">
+        <p>Dscale</p>
+        <div class="price">₹699</div>
+
+        <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',699)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',699)">Buy Now</button>
+
+    </div>
+
+    <div class="product-card">
+        <img src="softner.jpg" alt="Softner">
+        <p>Fabric Softener</p>
+        <div class="price">₹229</div>
+
+            <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',279)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',279)">Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="FRONT LOAD 1LR.jpg" alt="Top Load Tetra">
+        <p>Front Load Tetra – 1L</p>
+        <div class="price">₹299</div>
+
+        <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',299)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',299)">Buy Now</button>
+    </div>
+     <div class="product-card">
+        <img src="front load tetra.jpg" alt= "Tetra">
+        <p>Front Load pouch – 2L</p>
+        <div class="price">₹549</div>
+
+            <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',279)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',279)">Buy Now</button>
+    </div>
+     <div class="product-card">
+        <img src="adjustable stand high.jpg" alt="1L Tetra">
+        <p>Adjustable pedestral– Front load</p>
+        <div class="price">₹3,999</div>
+
+        <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',3999)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',3999)">Buy Now</button>
+    </div>
+     <!-- <div class="product-card">
+        <img src="front load stand.webp" alt="1L Tetra">
+        <p>pedestral– Front load</p>
+        <div class="price">₹3,499</div>
+    </div> -->
+     <div class="product-card">
+        <img src="blue covers dish and front.webp" alt="1L Tetra">
+        <p>protective cover– Front load</p>
+        <p>Available Colour in<mark>BLUE</mark></p>
+        <div class="price">₹799</div>
+
+         <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',279)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',279)">Buy Now</button>
+    </div>
+     <div class="product-card">
+        <img src="front loadand dishwasher cover.webp" alt="1L Tetra">
+        <p>protective cover– Front load</p>
+        <p>Available Colour in<mark>GREY</mark></p>
+        <div class="price">₹799</div>
+
+         <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',279)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',279)">Buy Now</button>
+    </div>
+    <!-- <div class="product-card">
+        <img src="washing machine cleaner 200g.jpg" alt="1L Tetra">
+        <p>washing Machine Cleaner</p>
+        <p>Removes Washing Powder Remnants</p>
+        <div class="price">699</div>
+    </div> -->
+
+    <div class="product-card">
+        <img src="laundry mesh bag 399.jpg" alt="1L Tetra">
+        <p>Laundery Mesh bag</p>
+        <div class="price">₹399</div>
+
+        <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',279)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',279)">Buy Now</button>
+    </div>
+</div>
+ <footer>
+    <mark>Contact Details: Mallesh : 9441804321/ 8179585395</mark>
+</footer>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <a href="checkout.html" alt="checkout"></a>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            background-color: palevioletred;
+            color: white;
+            padding: 10px;
+        }
+
+        h2 {
+            margin-top: 30px;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .product-card {
+            background: #fff;
+            padding: 15px;
+            width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+         /* 🔵 BUTTON STYLES */
+        .btn {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px;
+            margin: 5px;
+            width: 100%;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #0056b3;
+        }
+
+        .product-card img {
+            height: 250px;
+            width: 100%;
+            object-fit: contain;
+        }
+
+        .price {
+            font-size: 18px;
+            font-weight: bold;
+            color: green;
+            margin-top: 10px;
+        }
+         footer {
+            background-color: darkcyan;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+        h3{
+            text-align: center;
+            background-color: darkcyan;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Product Details</h1>
+
+<h2><mark>Dishwasher:</mark></h2>
+
+<div class="products">
+
+    <div class="product-card">
+        <img src="only detergent dishwasher.jpg" alt="dishwasher">
+        <p>Dishwasher Detergent</p>
+        <p>Eliminates Proteins,Strach & oil stains</p>
+        <div class="price">₹400</div>
+
+            <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',279)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',279)">Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="only salt dishwasher.webp" alt="1L Tetra">
+        <p>Dishwasher Salt</p>
+        <p>prevents spots & watermarks on utensils</p>
+        <div class="price">₹579</div>
+
+        <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',279)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',279)">Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="RINSE 400ML.webp" alt="Descale">
+        <p>Dishwasher Rinse-Aid</p>
+           Rinse(1000ml)<div class="price">₹599</div>
+        </p>
+
+         <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',279)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',279)">Buy Now</button>
+
+    </div>
+    
+    <div class="product-card">
+        <img src="RINSE 400ML.webp" alt="Descale">
+        <p>Dishwasher Rinse-Aid</p>
+        <p>Rinse(400ml)<div class="price">₹250</div>
+        </p>
+            
+         <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',279)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',279)">Buy Now</button>
+
+    </div>
+    
+
+    <div class="product-card">
+        <img src="nos dishwasher 25 tablet.webp" alt="Softner">
+        <p>Dishwasher Tablet (5in1) </p>
+        <p>{35 NOS tablet}<div class="price">₹750</div>
+
+        <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',279)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',279)">Buy Now</button>
+    </div>
+      <div class="product-card">
+        <img src="nos dishwasher 25 tablet.webp" alt="Softner">
+        <p>Dishwasher Tablet (5in1) </p>
+        <p>{25 NOS tablet}<div class="price">₹499</div>
+
+      <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',279)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',279)">Buy Now</button>
+    </div>
+
+<div class="product-card">
+        <img src="dishwasher cleaner.jpg" alt="dishwasher">
+        <p>Dishwasher cleaner</p>
+        <div class="price">₹799</div>
+
+        <button class="btn" onclick="addToCart(101,'Top Load Liquid – 1L',279)">Add to Cart</button>
+        <button class="btn" onclick="buyNow(101,'Top Load Liquid – 1L',279)">Buy Now</button>
+    </div>
+
+
+
+</div>
+
+</body>
+</html>
+ <footer>
+   <h3><mark>Contact Details: Mallesh : 9441804321 / 9703370722</mark></h3>
+</footer>    
+</body>
+</html>
